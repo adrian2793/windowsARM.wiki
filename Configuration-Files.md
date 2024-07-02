@@ -11,8 +11,6 @@ Supported versions `1.0.16 and higher`
 using { LibraryName }
 ```
 
-**Examples**
-
 ```c++
 using { FileSystem }
 using { Kernel }
