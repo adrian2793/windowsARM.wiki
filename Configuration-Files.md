@@ -37,13 +37,12 @@ using { exe : thor2 }
 ### Functions
 
 ```c++
-FunctioName
-FunctionName [ Argument1 : Argument1Content ]
-FunctionName [ Argument1 : Argument1Content | Argument2 : Argument2Content ]
+FunctionName
+FunctionName -> Arguments
 ```
 
 ```c++
 ShowPhoneInfo
-ShowPhoneInfo [ SaveFileTo : "C:\phoneInfo.txt" ]
-UnlockBootloader [ ffuFilePath : VisualData.ffuFilePath | edeFilePath = VisualData.edeFilePath | edpFilePath = VisualData.edpFilePath ]
+ShowPhoneInfo -> { "SaveFileTo", "C:\phoneInfo.txt"}
+UnlockBootloader { VisualData.ffuFilePath, VisualData.edeFilePath, VisualData.edpFilePath }
 ```
