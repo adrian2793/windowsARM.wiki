@@ -43,6 +43,6 @@ FunctionName -> Arguments
 
 ```c++
 ShowPhoneInfo
-ShowPhoneInfo -> { "SaveFileTo", "C:\phoneInfo.txt"}
+ShowPhoneInfo -> { C:\phoneInfo.txt }
 UnlockBootloader { VisualData.ffuFilePath, VisualData.edeFilePath, VisualData.edpFilePath }
 ```
