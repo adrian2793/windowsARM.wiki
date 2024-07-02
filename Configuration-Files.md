@@ -22,6 +22,8 @@ using { Kernel }
 
 You access executables by embedding them into the configuration file like the following
 
+**Definition**
+
 ```c++
 using { exe : FileName }
 ```
