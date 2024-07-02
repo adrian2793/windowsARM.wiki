@@ -2,6 +2,9 @@
 
 Supported versions `1.0.16 and higher`
 
+- [Libraries](#Libraries)
+- [Executables](#Executables)
+
 ### Libraries
 
 ```c++
