@@ -20,17 +20,11 @@ using { Kernel }
 
 ### Executables
 
-**Description**
-
 You access executables by embedding them into the configuration file like the following
-
-**Definition**
 
 ```c++
 using { exe : FileName }
 ```
-
-**Examples**
 
 ```c++
 using { exe : main }
