@@ -20,6 +20,7 @@ using { Kernel }
 | Library | Description |
 | --- | --- |
 | Kernel | This library needs to be included by default |
+| FileSystem | Access ressources of the FileSystem |
 
 ### Executables
 
