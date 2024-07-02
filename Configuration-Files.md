@@ -43,6 +43,5 @@ FunctionName -> Arguments
 
 ```c++
 ShowPhoneInfo
-ShowPhoneInfo -> { C:\phoneInfo.txt }
-UnlockBootloader { VisualData.ffuFilePath, VisualData.edeFilePath, VisualData.edpFilePath }
+FlashFFU ( VisualData.ffuFilePath )
 ```
