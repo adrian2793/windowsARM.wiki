@@ -1,6 +1,6 @@
 `Coming Soon`
 
-Required versions `1.0.16 and higher`
+Supported versions `1.0.16 and higher`
 
 ### Libraries
 
