@@ -37,6 +37,7 @@ FunctionName [ Argument1 : Argument1Content | Argument2 : Argument2Content ]
 ```
 
 ```c++
+ShowPhoneInfo
 ShowPhoneInfo [ SaveFileTo : "C:\phoneInfo.txt" ]
 UnlockBootloader [ ffuFilePath : VisualData.ffuFilePath | edeFilePath = VisualData.edeFilePath | edpFilePath = VisualData.edpFilePath ]
 ```
