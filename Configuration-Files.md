@@ -4,6 +4,7 @@ Supported versions `1.0.16 and higher`
 
 - [Libraries](#Libraries)
 - [Executables](#Executables)
+- [Functions](#Functions)
 
 ### Libraries
 
@@ -25,4 +26,17 @@ using { exe : FileName }
 ```c++
 using { exe : main }
 using { exe : thor2 }
+```
+
+### Functions
+
+```c++
+FunctioName
+FunctionName [ Argument1 : Argument1Content ]
+FunctionName [ Argument1 : Argument1Content | Argument2 : Argument2Content ]
+```
+
+```c++
+ShowPhoneInfo [ SaveFileTo : "C:\phoneInfo.txt" ]
+UnlockBootloader [ ffuFilePath : VisualData.ffuFilePath | edeFilePath = VisualData.edeFilePath | edpFilePath = VisualData.edpFilePath ]
 ```
