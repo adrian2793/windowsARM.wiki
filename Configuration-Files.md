@@ -11,7 +11,7 @@ Supported versions `1.0.16 and higher`
 using { LibraryName }
 ```
 
-Examples
+**Examples**
 
 ```c++
 using { FileSystem }
@@ -26,7 +26,7 @@ You access executables by embedding them into the configuration file like the fo
 using { exe : FileName }
 ```
 
-Examples
+**Examples**
 
 ```c++
 using { exe : main }
