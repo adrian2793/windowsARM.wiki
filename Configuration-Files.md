@@ -38,7 +38,7 @@ using { exe : thor2 }
 
 ```c++
 FunctionName
-FunctionName -> Arguments
+FunctionName ( Arguments )
 ```
 
 ```c++
