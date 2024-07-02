@@ -21,6 +21,7 @@ using { Kernel }
 | --- | --- |
 | Kernel | This library needs to be included by default |
 | FileSystem | Access ressources of the FileSystem |
+| VisualData | Includes the variables containing the phone data and other variables related to that |
 
 ### Executables
 
