@@ -1,8 +1,8 @@
 With configuration files everyone can make their own scripts
 
-## Syntax
+# Syntax
 
-### Libraries
+## Libraries
 
 ```ini
 ```
