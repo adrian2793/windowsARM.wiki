@@ -20,7 +20,7 @@ using { Kernel }
 
 ### Executables
 
-You access executables by embedding them into the configuration file like the following
+> You access executables by embedding them into the configuration file like the following
 
 **Definition**
 
