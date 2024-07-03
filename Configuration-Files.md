@@ -38,10 +38,10 @@ using { exe : thor2 }
 
 ```c++
 FunctionName
-FunctionName ( Arguments )
+FunctionName : Arguments
 ```
 
 ```c++
 ShowPhoneInfo
-FlashFFU ( VisualData.ffuFilePath )
+FlashFFU : VisualData.ffuFilePath
 ```
